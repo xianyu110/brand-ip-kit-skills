@@ -29,6 +29,8 @@ One character sheet → 12 brand deliverables, real GPT Image 2.5 outputs for a 
 
 ---
 
+> 📊 **实测汇总**：文中用到的 GPT Image 2.5（Flare / Sunburst）在 TryAllAPI 的实时价格、分组倍率与模型广场实操截图见 [tryallapi-hub · gpt-image-2.5-flare](https://xianyu110.github.io/tryallapi-hub/models/gpt-image-2.5-flare.html)；全部 278 个在架模型目录见 [全模型实测汇总](https://xianyu110.github.io/tryallapi-hub/)。
+
 ## 🇨🇳 中文
 
 做一个品牌 IP，真正难的不是"画出一只可爱的猫"，而是**让这只猫在 logo、名片、包装、表情包、海报、周边上都是同一只猫**，并且每样东西都符合它的用途（能缩到 16px、能印珐琅徽章、能被头像裁成圆）。
@@ -153,6 +155,8 @@ export GPTIMAGE_BASE_URL=https://tryallapi.com/v1  # 兜底网关，OpenAI 兼�
 python skills/ip-character-sheet/scripts/generate.py --model flare --size 1536x1024 \
   --prompt-file prompt.txt --out out/ip-sheet.png
 ```
+
+模型实时价格与实测核验（含 GPT Image 2.5 Flare / Sunburst）：[TryAllAPI 全模型实测汇总](https://xianyu110.github.io/tryallapi-hub/)。
 
 做电商？姊妹仓库 👉 [**xianyu110/ecommerce-image-skills**](https://github.com/xianyu110/ecommerce-image-skills)：12 个电商出图 skill（白底主图、场景图、A+、详情长图、小红书封面……），和本仓库共用同一套出图方式，IP 做好后可以直接拿去做商品图。
 
